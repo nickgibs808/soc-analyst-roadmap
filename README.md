@@ -1,7 +1,7 @@
 # SOC Home Lab – Windows Security Monitoring with Splunk
 
 ## Overview
-This project simulates a Tier-1 SOC analyst environment using a Windows virtual machine and Splunk SIEM. The lab focuses on ingesting Windows Security Event Logs, building detections, creating alerts, and documenting security incidents aligned to the MITRE ATT&CK framework.
+This project simulates a SOC analyst environment using a Windows virtual machine and Splunk SIEM. The lab focuses on ingesting Windows Security Event Logs, building detections, creating alerts, and documenting security incidents aligned to the MITRE ATT&CK framework.
 
 ## Tools Used
 - Windows 11 Virtual Machine (UTM on macOS)
